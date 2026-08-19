@@ -1,0 +1,29 @@
+@model UserManagementMVC.ViewModels.LoginViewModel;
+
+<h2 class="text-center">Welcome Back 👋</h2>
+<p class="text-center text-muted" style="font-size: 0.9rem;">
+    Sign in to access your account.
+</p>
+
+<form asp-controller="Account" asp-action="Login" method="post">
+    <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+    <div class="form-group mb-4">
+        <label asp-for="Email" class="fw-bold"></label>
+        <input asp-for="Email" type="email" class="form-control" />
+        <span asp-validation-for="Email" class="text-danger" style="font-size: 0.8rem;"></span>
+    </div>
+
+    <div class="form-group mb-4">
+        <label asp-for="Password" class="fw-bold"></label>
+        <input asp-for="Password" type="password" class="form-control" />
+        <span asp-validation-for="Password" class="text-danger" style="font-size: 0.8rem;"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary w-100">Login</button>
+    
+    <span class="d-block mt-3 text-center">
+        Don't have an account? 
+        <a asp-action="Register" class="fs-sm text-decoration-none">Register here.</a>
+    </span>
+</form>

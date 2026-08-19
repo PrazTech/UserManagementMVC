@@ -1,0 +1,10 @@
+<div class="mb-4">
+    <h1 class="fw-bold text-dark">
+        Welcome back, <span class="text-primary text-capitalize">@ViewBag.UserName</span>! 👋
+    </h1>
+    <p class="text-muted mb-0">Here is what's happening with your account today.</p>
+</div>
+
+<form asp-controller="Account" asp-action="Logout" method="post">
+    <button type="submit" class="btn btn-danger mt-6">Logout</button>
+</form>
