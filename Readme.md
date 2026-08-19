@@ -15,10 +15,10 @@ A secure, full-stack user management web application built with **C#**, **ASP.NE
 
 ## 🛠️ Tech Stack
 
-- **Backend:** C#, ASP.NET Core MVC (.NET 8)
+- **Backend:** C#, ASP.NET Core MVC (.NET 10)
 - **ORM / Data Access:** Entity Framework Core
-- **Database:** PostgreSQL / SQL Server
-- **Frontend:** HTML5, CSS3, Razor Views, Bootstrap / Tailwind CSS
+- **Database:** PostgreSQL
+- **Frontend:** HTML5, CSS3, Razor Views, Bootstrap
 
 ---
 
@@ -31,8 +31,8 @@ Follow these instructions to get a local copy of the project up and running on y
 Ensure you have the following installed:
 
 - [.NET SDK](https://dotnet.microsoft.com/download) (Version 8.0 or later recommended)
-- Database Server (e.g., [PostgreSQL](https://www.postgresql.org/) or [SQL Server](https://www.microsoft.com/sql-server))
-- An IDE such as [Visual Studio Code](https://code.visualstudio.com/) or [Visual Studio](https://visualstudio.microsoft.com/)
+- Database Server (e.g., [PostgreSQL](https://www.postgresql.org/)
+- An IDE such as [Visual Studio Code](https://code.visualstudio.com/)
 
 ---
 
